@@ -1,0 +1,5 @@
+name = "VerifiedECE"
+defaultTargets = ["VerifiedECE"]
+
+[[lean_lib]]
+name = "VerifiedECE"
